@@ -4,7 +4,7 @@ Lightweight 1.3 MB native .NET Windows 10 & 11 (x64) hardware bottleneck auditor
 
 - **Website & Direct Download:** https://zenithplus.pages.dev
 - **Direct EXE (`Zenith+.exe`, 1,351 KB):** https://zenithplus.pages.dev/downloads/Zenith+.exe
-- **SHA-256 (`v2.2.0 Build 122`):** `9293246142D66F22318D7C7DDF74BCFF5BF31D6800BF48E8D47825F66EB1B40D`
+- **SHA-256 (`v2.2.0 Build 122`):** `AEABA1EFE59B77ABD79FF335BF9BB61EF60BF52A4200D1EB68C73032A26A8F6A`
 - **Discord Community & Free Keys:** https://discord.gg/yyUXQWvp4G
 - **Free Browser Tools:** [Mouse Polling Rate & Jitter Tester](https://zenithplus.pages.dev/mouse-polling-rate-test/) · [Blur Busters VRR FPS Cap Calculator](https://zenithplus.pages.dev/vrr-fps-cap-calculator/)
 
@@ -28,5 +28,5 @@ Optional tweaking, debloating, and 13 competitive game presets activate via free
 ## Verify Your Download (PowerShell)
 ```powershell
 (Get-FileHash "$env:USERPROFILE\Downloads\Zenith+.exe" -Algorithm SHA256).Hash
-# Expected (v2.2.0 Build 122): 9293246142D66F22318D7C7DDF74BCFF5BF31D6800BF48E8D47825F66EB1B40D
+# Expected (v2.2.0 Build 122): AEABA1EFE59B77ABD79FF335BF9BB61EF60BF52A4200D1EB68C73032A26A8F6A
 ```

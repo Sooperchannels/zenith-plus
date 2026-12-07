@@ -1,20 +1,32 @@
-# Zenith+
+# Zenith+ (v2.2.0 · Build 122)
 
-Lightweight Windows 10 & 11 optimization tool for AMD, NVIDIA, and Intel gaming PCs. Safe with Riot Vanguard, Easy Anti-Cheat, and BattlEye, with automatic backups and 1-click undo.
+Lightweight 1.3 MB native .NET Windows 10 & 11 (x64) hardware bottleneck auditor, per-driver ETW DPC profiler, frame-time benchmark, and reversible gaming PC tuning utility.
 
-- **Website & Live Benchmarks:** https://zenithplus.pages.dev
-- **Official Discord (Download & Free Keys):** https://discord.gg/yyUXQWvp4G
+- **Website & Direct Download:** https://zenithplus.pages.dev
+- **Direct EXE (`Zenith+.exe`, 1,351 KB):** https://zenithplus.pages.dev/downloads/Zenith+.exe
+- **SHA-256 (`v2.2.0 Build 122`):** `9293246142D66F22318D7C7DDF74BCFF5BF31D6800BF48E8D47825F66EB1B40D`
+- **Discord Community & Free Keys:** https://discord.gg/yyUXQWvp4G
+- **Free Browser Tools:** [Mouse Polling Rate & Jitter Tester](https://zenithplus.pages.dev/mouse-polling-rate-test/) · [Blur Busters VRR FPS Cap Calculator](https://zenithplus.pages.dev/vrr-fps-cap-calculator/)
 
-## Features
-- **Stutter Doctor & Audio Cleaner:** Scans USB mouse sleep, hidden Windows audio enhancements, GPU deep sleep, RAM speed, and overlays in 2 seconds.
-- **Interrupt Affinity & 0.50ms Timer:** Moves GPU, mouse USB, and Ethernet interrupts off CPU 0 and locks a 0.50ms timer while gaming.
-- **Auto Game Profiles & Mini FPS HUD:** Click-through corner FPS, 1% Low, GPU Temp, and Ping overlay with per-game auto profiles.
-- **Pro Game Configs:** 1-click competitive configs for Fortnite, VALORANT, Roblox, CS2, Apex Legends, and Warzone (with automatic backups).
-- **4-Pillar Native ETW Benchmark:** Tracks 1% and 0.1% lows, GPU clocks/hotspot, DPC latency, and WHEA stability errors with zero DLL injection.
-- **Working Driver Backup & Reboot Save:** Native `pnputil` driver snapshot/restore and full persistence across PC restarts.
+## Free Diagnostic Mode (No Key or Account Required)
+Download and run `Zenith+.exe` directly — all diagnostic and benchmark tools work free out of the box with zero unsigned kernel drivers and zero DLL injection (safe with Riot Vanguard, Easy Anti-Cheat, BattlEye, and Ricochet):
 
-## Guides
-- [Fortnite FPS Boost & Stutter Fix](https://zenithplus.pages.dev/fortnite-fps-boost/)
-- [VALORANT Low Input Delay (Vanguard Safe)](https://zenithplus.pages.dev/valorant-low-latency/)
-- [Fix Windows 11 Micro-Stutters](https://zenithplus.pages.dev/fix-pc-stutters/)
-- [Free 7-Day Trial & Free Lifetime](https://zenithplus.pages.dev/free-lifetime/)
+- **9-Point Hardware & BIOS Audit:** Verifies GPU PCIe link width (x16 vs degraded x8), dual-channel RAM & XMP/EXPO rate, NVMe SMART health/temp/wear, motherboard BIOS release date (flagging pre-0x129/0x12B Intel 13th/14th Gen and early AM5 BIOS), mixed-Hz multi-monitor DWM risk, GPU/chipset driver ages, USB mouse root hub isolation, and pagefile placement.
+- **Built-In Per-Driver DPC/ISR Blame Profiler:** Traces NT kernel DPC/ISR latency via native ETW (`SystemInterruptProviderGuid`) and maps spikes directly to `.sys` drivers (`nvlddmkm.sys`, `amdkmdag.sys`, `dxgkrnl.sys`, `tcpip.sys`, `HDAudBus.sys`).
+- **Raw Mouse Polling Rate & USB Jitter Tester:** Live 5-second Win32 `WM_INPUT` polling check (125–8000 Hz).
+- **60-Second Zero-Injection ETW Proof Capture & 3D Benchmark:** Captures Before/After Avg FPS, 1% lows, 0.1% lows, and frame time (ms) with monochrome Proof Card PNG export.
+- **Sanitized Copy PC Report:** Copies hardware, BIOS, and top DPC driver metrics (zero personal info or license data).
+
+## Reversible System Tuning (Free Keys in Discord)
+Optional tweaking, debloating, and 13 competitive game presets activate via free keys in Discord (instant auto-approved 1-day trial; 2 invites = 7-Day Pro; 5 = 30-Day Pro + VIP; 10 = Permanent Lifetime):
+
+- Hardware-matched tuning for AMD Ryzen (including Dual-CCD X3D), Intel Hybrid, NVIDIA RTX, AMD Radeon, and Intel Arc.
+- Automatic pre-edit backup of every registry value, power plan, service, and game config with 1-click **Undo Everything**.
+- 13 reversible game configs (Fortnite, VALORANT, CS2, Roblox, Apex Legends, Warzone, Marvel Rivals, R6 Siege, Overwatch 2, Rust, Tarkov, Rocket League, Minecraft Java G1GC JVM tuning) with optional Blur Busters VRR frame cap.
+- SHA-256 checksum-verified self-updater (`version.json`).
+
+## Verify Your Download (PowerShell)
+```powershell
+(Get-FileHash "$env:USERPROFILE\Downloads\Zenith+.exe" -Algorithm SHA256).Hash
+# Expected (v2.2.0 Build 122): 9293246142D66F22318D7C7DDF74BCFF5BF31D6800BF48E8D47825F66EB1B40D
+```

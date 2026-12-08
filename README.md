@@ -1,10 +1,10 @@
 # Zenith+ (v2.2.0 · Build 122)
 
-Lightweight 1.41 MB native .NET Windows 10 & 11 (x64) hardware bottleneck auditor, per-driver ETW DPC profiler, frame-time benchmark, and reversible gaming PC tuning utility.
+Lightweight 1.43 MB native .NET Windows 10 & 11 (x64) hardware bottleneck auditor, per-driver ETW DPC profiler, frame-time benchmark, and reversible gaming PC tuning utility.
 
 - **Website & Direct Download:** https://zenithplus.pages.dev
-- **Direct EXE (`Zenith+.exe`, 1,441 KB):** https://zenithplus.pages.dev/downloads/Zenith+.exe
-- **SHA-256 (`v2.2.0 Build 122`):** `3FEBA75BE0E2E18518D46EF9CDC4490A4813EFF31029ED0FE1DE0AF8E14B246F`
+- **Direct EXE (`Zenith+.exe`, 1,461 KB):** https://zenithplus.pages.dev/downloads/Zenith+.exe
+- **SHA-256 (`v2.2.0 Build 122`):** `48BE7AC457C28B5F69898B45050AB88DB3008903C8785A02B5EC77EB30724DFF`
 - **Discord Community & Free Keys:** https://discord.gg/yyUXQWvp4G
 - **Free Browser Tools:** [Mouse Polling Rate & Jitter Tester](https://zenithplus.pages.dev/mouse-polling-rate-test/) · [Blur Busters VRR FPS Cap Calculator](https://zenithplus.pages.dev/vrr-fps-cap-calculator/)
 
@@ -28,5 +28,5 @@ Optional tweaking, debloating, and 13 competitive game presets activate via free
 ## Verify Your Download (PowerShell)
 ```powershell
 (Get-FileHash "$env:USERPROFILE\Downloads\Zenith+.exe" -Algorithm SHA256).Hash
-# Expected (v2.2.0 Build 122): 3FEBA75BE0E2E18518D46EF9CDC4490A4813EFF31029ED0FE1DE0AF8E14B246F
+# Expected (v2.2.0 Build 122): 48BE7AC457C28B5F69898B45050AB88DB3008903C8785A02B5EC77EB30724DFF
 ```
